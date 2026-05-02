@@ -9,9 +9,9 @@ authors:
     email: arena235research@gmail.com
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.PLACEHOLDER
+    value: 10.5281/zenodo.19966634
     description: Zenodo archive of this repository
-repository-code: https://github.com/<your-handle>/<this-repo>
+repository-code: https://github.com/osmar235/eeg-emg-architecture-data-matching
 keywords:
   - EEG
   - EMG

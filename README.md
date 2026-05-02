@@ -71,7 +71,7 @@ github_release/
 ### 1. Setup
 
 ```bash
-git clone https://github.com/<your-handle>/<this-repo>.git
+git clone https://github.com/osmar235/eeg-emg-architecture-data-matching.git
 cd <this-repo>
 python -m venv .venv
 
@@ -177,7 +177,7 @@ If you use this repository, please cite both the manuscript and the Zenodo archi
   title     = {Architecture-Data Matching for EEG-EMG Decoding (code, results, figures)},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {<10.5281/zenodo.PLACEHOLDER>}
+  doi       = {10.5281/zenodo.19966634}
 }
 ```
 
