@@ -1,0 +1,19 @@
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# Reading WAY-EEG-GAL .mat files
+# scipy.io.loadmat handles v7.0 .mat — no separate hdf5 needed
+
+# Deep learning (PyTorch path; recommended for production)
+# For CUDA install, see README:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.0
+
+# JAX path (used by the legacy 03_deep_models.py prototype)
+jax>=0.4
+flax>=0.7
+optax>=0.1

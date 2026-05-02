@@ -1,0 +1,46 @@
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Preprocessed cache (too large for GitHub; on Zenodo)
+cache_v2/
+cache/
+*.npz
+
+# Raw WAY-EEG-GAL (re-download from PhysioNet)
+HS_P*_S*.mat
+P*_AllLifts.mat
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Manuscript drafts (the docx lives in OneDrive, not the repo)
+*.docx
+~$*.docx
+
+# Manuscript-page screenshots
+manuscript_*.jpg
+
+# pip
+*.whl
+
+# tmp builds
+/tmp/
+/build/
